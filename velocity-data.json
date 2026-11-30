@@ -942,6 +942,18 @@
         "rate": 160,
         "minHours": 12,
         "plannedHours": 12
+      },
+      "School Fix - Ongoing Support": {
+        "plan": "",
+        "rate": 165,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Purdue - Magento Upgrade 2.4.9": {
+        "plan": "",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
       }
     }
   },
