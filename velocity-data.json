@@ -1146,7 +1146,8 @@
     },
     "2026-12": {
       "PSU Extension - Ongoing Support": "High request volume, steady flow of small approved items",
-      "Purdue - Ongoing Support": ""
+      "Purdue - Ongoing Support": "",
+      "Purdue - Magento Upgrade 2.4.9": "Kicked off, development under way with Sohel."
     }
   }
 }
