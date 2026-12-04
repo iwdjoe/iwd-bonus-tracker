@@ -955,6 +955,128 @@
         "minHours": 0,
         "plannedHours": 0
       }
+    },
+    "2026-12": {
+      "School Fix - Maintenance": {
+        "plan": "Core",
+        "rate": 165,
+        "minHours": 80,
+        "plannedHours": 80
+      },
+      "Purdue - Maintenance": {
+        "plan": "Support",
+        "rate": 150,
+        "minHours": 20,
+        "plannedHours": 20
+      },
+      "Warner Press - Maintenance": {
+        "plan": "Light Touch",
+        "rate": 150,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Europa Eyewear - General": {
+        "plan": "Support",
+        "rate": 150,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "US Camera Pro - Maintenance": {
+        "plan": "Support",
+        "rate": 160,
+        "minHours": 20,
+        "plannedHours": 20
+      },
+      "Europa Eyewear - EyeBobs to Bloomingdale’s Integration": {
+        "plan": "Support",
+        "rate": 150,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "PSU Creamery - Maintenance": {
+        "plan": "Light Touch",
+        "rate": 160,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "PSU - Enhanced Learning Platform": {
+        "plan": "Core",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "DMCE - Adobe Commerce": {
+        "plan": "Core",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Europa Eyewear - B2B Replatforming": {
+        "plan": "Core",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Inyo Pools - Phase 2 Mission 100% Traffic": {
+        "plan": "Core",
+        "rate": 160,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Inyo Pools - On Going Support": {
+        "plan": "Support",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Dominate - Maintenance": {
+        "plan": "Support",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "PSU Extension - Ongoing Support": {
+        "plan": "Support",
+        "rate": 160,
+        "minHours": 40,
+        "plannedHours": 40
+      },
+      "Dominate - Ongoing Support": {
+        "plan": "",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "DMC Tools - Ongoing Support": {
+        "plan": "Support",
+        "rate": 140,
+        "minHours": 20,
+        "plannedHours": 20
+      },
+      "Purdue - Magento Upgrade": {
+        "plan": "Support",
+        "rate": 160,
+        "minHours": 12,
+        "plannedHours": 12
+      },
+      "School Fix - Ongoing Support": {
+        "plan": "",
+        "rate": 165,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Purdue - Magento Upgrade 2.4.9": {
+        "plan": "",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      },
+      "Purdue - Ongoing Support": {
+        "plan": "",
+        "rate": 155,
+        "minHours": 0,
+        "plannedHours": 0
+      }
     }
   },
   "status": {
