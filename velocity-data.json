@@ -966,20 +966,14 @@
       "Europa Eyewear - General": {
         "plan": "Support",
         "rate": 150,
-        "minHours": 0,
-        "plannedHours": 0
+        "minHours": 20,
+        "plannedHours": 20
       },
       "US Camera Pro - Maintenance": {
         "plan": "Support",
         "rate": 160,
         "minHours": 20,
         "plannedHours": 20
-      },
-      "Europa Eyewear - EyeBobs to Bloomingdale’s Integration": {
-        "plan": "Support",
-        "rate": 150,
-        "minHours": 0,
-        "plannedHours": 0
       },
       "PSU Creamery - Maintenance": {
         "plan": "Light Touch",
@@ -991,31 +985,25 @@
         "plan": "Core",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 60
       },
       "DMCE - Adobe Commerce": {
         "plan": "Core",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 40
       },
       "Europa Eyewear - B2B Replatforming": {
         "plan": "Core",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 0
-      },
-      "Inyo Pools - Phase 2 Mission 100% Traffic": {
-        "plan": "Core",
-        "rate": 160,
-        "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 40
       },
       "Inyo Pools - On Going Support": {
         "plan": "Support",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 120
       },
       "PSU Extension - Ongoing Support": {
         "plan": "Support",
