@@ -957,18 +957,6 @@
       }
     },
     "2026-12": {
-      "School Fix - Maintenance": {
-        "plan": "Core",
-        "rate": 165,
-        "minHours": 80,
-        "plannedHours": 80
-      },
-      "Purdue - Maintenance": {
-        "plan": "Support",
-        "rate": 150,
-        "minHours": 20,
-        "plannedHours": 20
-      },
       "Warner Press - Maintenance": {
         "plan": "Light Touch",
         "rate": 150,
@@ -1029,12 +1017,6 @@
         "minHours": 0,
         "plannedHours": 0
       },
-      "Dominate - Maintenance": {
-        "plan": "Support",
-        "rate": 155,
-        "minHours": 0,
-        "plannedHours": 0
-      },
       "PSU Extension - Ongoing Support": {
         "plan": "Support",
         "rate": 160,
@@ -1042,7 +1024,7 @@
         "plannedHours": 40
       },
       "Dominate - Ongoing Support": {
-        "plan": "",
+        "plan": "Light Touch",
         "rate": 155,
         "minHours": 0,
         "plannedHours": 0
@@ -1053,29 +1035,23 @@
         "minHours": 20,
         "plannedHours": 20
       },
-      "Purdue - Magento Upgrade": {
-        "plan": "Support",
-        "rate": 160,
-        "minHours": 12,
-        "plannedHours": 12
-      },
       "School Fix - Ongoing Support": {
-        "plan": "",
+        "plan": "Support",
         "rate": 165,
-        "minHours": 0,
-        "plannedHours": 0
+        "minHours": 80,
+        "plannedHours": 80
       },
       "Purdue - Magento Upgrade 2.4.9": {
-        "plan": "",
-        "rate": 155,
+        "plan": "Core",
+        "rate": 160,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 70
       },
       "Purdue - Ongoing Support": {
-        "plan": "",
+        "plan": "Support",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 20
       }
     }
   },
