@@ -1009,7 +1009,7 @@
         "plan": "Light Touch",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 1
       },
       "DMC Tools - Ongoing Support": {
         "plan": "Support",
@@ -1043,7 +1043,7 @@
       },
       "Inyo Pools - Phase 2 Mission 100% Traffic": {
         "plan": "Core",
-        "rate": null,
+        "rate": 160,
         "minHours": 0,
         "plannedHours": 0
       }
