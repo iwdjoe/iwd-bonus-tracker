@@ -979,25 +979,25 @@
         "plan": "Core",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 60
+        "plannedHours": 35
       },
       "DMCE - Adobe Commerce": {
         "plan": "Core",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 70
+        "plannedHours": 40
       },
       "Europa Eyewear - B2B Replatforming": {
         "plan": "Core",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 60
+        "plannedHours": 70
       },
       "Inyo Pools - On Going Support": {
         "plan": "Support",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 150
+        "plannedHours": 90
       },
       "PSU Extension - Ongoing Support": {
         "plan": "Support",
@@ -1021,13 +1021,13 @@
         "plan": "Support",
         "rate": 165,
         "minHours": 80,
-        "plannedHours": 80
+        "plannedHours": 110
       },
       "Purdue - Magento Upgrade 2.4.9": {
         "plan": "Core",
         "rate": 160,
         "minHours": 0,
-        "plannedHours": 70
+        "plannedHours": 50
       },
       "Purdue - Ongoing Support": {
         "plan": "Support",
