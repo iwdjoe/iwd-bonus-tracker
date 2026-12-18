@@ -1145,7 +1145,7 @@
       "PSU Extension - Ongoing Support": "On plan."
     },
     "2026-12": {
-      "PSU Extension - Ongoing Support": "On Demand",
+      "PSU Extension - Ongoing Support": "On Demand, approved tasks for remaining month",
       "Purdue - Ongoing Support": "On demand",
       "Purdue - Magento Upgrade 2.4.9": "Still blocked until the client upgrades the Dev server. No reply since Dec 3. I met with them, and they promised to look at this.  41h logged.Was 50h / Set to 42h",
       "School Fix - Ongoing Support": "Expediting. The Min Qty fix and the security patch deploy Mon Dec 21. cXML PunchOut with TradeCentric is now a focus. 105h logged. Set to 130h",
