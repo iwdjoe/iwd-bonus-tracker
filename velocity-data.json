@@ -961,7 +961,7 @@
         "plan": "Light Touch",
         "rate": 150,
         "minHours": 0,
-        "plannedHours": 0
+        "plannedHours": 3
       },
       "US Camera Pro - Maintenance": {
         "plan": "Support",
