@@ -997,7 +997,7 @@
         "plan": "Support",
         "rate": 155,
         "minHours": 0,
-        "plannedHours": 90
+        "plannedHours": 120
       },
       "PSU Extension - Ongoing Support": {
         "plan": "Support",
@@ -1038,12 +1038,6 @@
       "Europa Eyewear - Ongoing Support": {
         "plan": "",
         "rate": 155,
-        "minHours": 0,
-        "plannedHours": 0
-      },
-      "Inyo Pools - Phase 2 Mission 100% Traffic": {
-        "plan": "Core",
-        "rate": 160,
         "minHours": 0,
         "plannedHours": 0
       }
